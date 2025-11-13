@@ -1,0 +1,1 @@
+{"IdP":"P_65114","NameP":"Artemka","LastNameP":"Morkovkin","MiddleNameP":"Petrov","BirthdayP":"14.11.2025","LastAppointmentP":"01.11.2025","LastDoctorP":"Ivan","DiagnosisP":"ORVI","RecomendationsP":"lejat"}

@@ -1,0 +1,14 @@
+{
+  "version": 2,
+<<<<<<< HEAD
+  "dgSpecHash": "i5vUY2OkOdA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\User\\Desktop\\отчеты\\pract7\\pract7.csproj",
+=======
+  "dgSpecHash": "FDtHxYM3afY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\User\\Desktop\\pract7\\pract7.csproj",
+>>>>>>> 286057ae2e26ffbe2ad59413064300eb1ccd7608
+  "expectedPackageFiles": [],
+  "logs": []
+}

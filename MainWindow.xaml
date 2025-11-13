@@ -1,0 +1,248 @@
+﻿<Window x:Class="pract7.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pract7"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="1000">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="300"/>
+            <ColumnDefinition Width="300"/>
+            <ColumnDefinition Width="400"/>
+        </Grid.ColumnDefinitions>
+<<<<<<< HEAD
+        <Grid.RowDefinitions>
+            <RowDefinition Height="510"/>
+            <RowDefinition Height="90"/>
+        </Grid.RowDefinitions>
+=======
+>>>>>>> 286057ae2e26ffbe2ad59413064300eb1ccd7608
+        <Grid x:Name="OnePanel">
+            <Grid.RowDefinitions>
+            <RowDefinition Height="180"/>
+            <RowDefinition Height="90"/>
+            <RowDefinition Height="240"/>
+        </Grid.RowDefinitions>
+        <Border Width="300" Height="178" BorderThickness="1" BorderBrush="Black">
+            <StackPanel Orientation="Horizontal">
+                <StackPanel>
+                    <Label Width="140" Content="Введите имя:"/>
+                    <Label Content="Введите фамилию:"/>
+                    <Label Content="Введите отчество:"/>
+                    <Label Content="Введите специальность:"/>
+                    <Label Content="Введите пароль:"/>
+                    <Label Content="Подтвердите пароль:"/>
+                </StackPanel>
+                <StackPanel x:Name="RegPanel">
+                    <TextBox Text="{Binding Name, Mode=TwoWay}" Name="Name" Margin="4" Width="150" HorizontalAlignment="Left"></TextBox>
+                    <TextBox Text="{Binding LastName, Mode=TwoWay}" Name="LastName" Margin="4" Width="150" HorizontalAlignment="Left"></TextBox>
+                    <TextBox Text="{Binding MiddleName, Mode=TwoWay}" Name="MiddleName" Margin="4"  Width="150" HorizontalAlignment="Left"></TextBox>
+                    <TextBox Text="{Binding Special, Mode=TwoWay}" Name="Special" Margin="4" Width="150" HorizontalAlignment="Left"></TextBox>
+                    <TextBox Text="{Binding Password, Mode=TwoWay}" Name="Password" Margin="4" Width="150" HorizontalAlignment="Left"></TextBox>
+                    <TextBox Text="{Binding ReturnPassword, Mode=TwoWay}" Name="ReturnPassword" Margin="4" Width="150" HorizontalAlignment="Left"></TextBox>
+                    <Button Width="130" Height="20" Content="Зарегистрироваться" Click="Button_Click"></Button>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+        <Border Width="300" Height="80" BorderThickness="1" BorderBrush="Black" Grid.Row="1">
+            <StackPanel Orientation="Horizontal" Grid.Row="1">
+                <StackPanel>
+                    <Label Width="142" Content="Введите id:"/>
+                    <Label Content="Введите пароль:"/>
+                </StackPanel>
+                <StackPanel >
+                    <TextBox Text="{Binding Id, Mode=TwoWay}" Margin="4" Width="150" HorizontalAlignment="Stretch" Name="inputId"></TextBox>
+                    <TextBox Text="{Binding Password, Mode=OneWayToSource}" Margin="4" Width="150" HorizontalAlignment="Left" Name="inputBox"></TextBox>
+                    <Button Width="70" Height="20" Content="Войти" Click="Button1_Click"></Button>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+        <Border Width="300" Height="240" BorderThickness="1" BorderBrush="Black" Grid.Row="3">
+            <StackPanel Orientation="Horizontal" Grid.Row="2">
+                <StackPanel>
+                    <Label Content="Информация о пользователе"></Label>
+                    <Label Content="ID:"/>
+<<<<<<< HEAD
+                    <TextBlock Text="{Binding Id, Mode=OneTime}"/>
+                    <Label Content="Имя:"/>
+                    <TextBlock Text="{Binding Name, Mode=OneTime}"/>
+                    <Label Content="Фамилию:"/>
+                    <TextBlock Text="{Binding LastName, Mode=OneTime}"/>
+                    <Label Content="Отчество:"/>
+                    <TextBlock Text="{Binding MiddleName, Mode=OneTime}"/>
+                    <Label Content="Специальность:"/>
+                    <TextBlock Text="{Binding Special, Mode=OneTime}"/>
+=======
+                    <TextBlock Text="{Binding Id,Mode=OneTime}"/>
+                    <Label Content="Имя:"/>
+                    <TextBlock Text="{Binding Name,Mode=OneTime}"/>
+                    <Label Content="Фамилию:"/>
+                    <TextBlock Text="{Binding LastName,Mode=OneTime}"/>
+                    <Label Content="Отчество:"/>
+                    <TextBlock Text="{Binding MiddleName,Mode=OneTime}"/>
+                    <Label Content="Специальность:"/>
+                    <TextBlock Text="{Binding Special,Mode=OneTime}"/>
+>>>>>>> 286057ae2e26ffbe2ad59413064300eb1ccd7608
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+<<<<<<< HEAD
+        <Grid Grid.Column="1" x:Name="TwoPanel">
+=======
+        <Grid Grid.Column="1">
+>>>>>>> 286057ae2e26ffbe2ad59413064300eb1ccd7608
+            <Grid.RowDefinitions>
+                <RowDefinition Height="62"/>
+                <RowDefinition Height="448"/>
+            </Grid.RowDefinitions>
+            <Border Width="300" Height="60" BorderThickness="1" BorderBrush="Black" Grid.Row="0" >
+                <StackPanel Orientation="Horizontal" Grid.Row="1">
+                    <StackPanel>
+<<<<<<< HEAD
+                        <Label Width="142" Content="Введите id пациента:"/>
+                        
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Name="inputId2" TextChanged="inputId2_TextChanged" Text="{Binding IdP, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"></TextBox>
+=======
+                        <Label Width="142" Content="Введите имя пациента:"/>
+                        
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Name="inputId2"></TextBox>
+>>>>>>> 286057ae2e26ffbe2ad59413064300eb1ccd7608
+                        <Button Width="70" Height="20" Content="Найти" Click="Button2_Click"></Button>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+            <Border Width="300" Height="448" BorderThickness="1" BorderBrush="Black" Grid.Row="1" VerticalAlignment="Top">
+                <StackPanel Orientation="Horizontal" Grid.Row="2">
+<<<<<<< HEAD
+                    <StackPanel x:Name="Info">
+                        <Label Content="Информация о пациенте"></Label>
+                        <Label Content="Имя:"/>
+                        <TextBlock Text="{Binding NameP, Mode=OneTime}" Name="n"/>
+                        <Label Content="Фамилия:"/>
+                        <TextBlock Text="{Binding LastNameP, Mode=OneTime}" Name="l"/>
+                        <Label Content="Отчество:"/>
+                        <TextBlock Text="{Binding MiddleNameP, Mode=OneTime}" Name="m"/>
+                        <Label Content="День рождения:"/>
+                        <TextBlock Text="{Binding BirthdayP, Mode=OneTime}" Name="b"/>
+                        <Label Content="Дата прошлого посещения:"/>
+                        <TextBlock Text="{Binding LastAppointmentP, Mode=OneTime}" Name="a"/>
+                        <Label Content="Прошлый доктор:"/>
+                        <TextBlock Text="{Binding LastDoctorP, Mode=OneTime}" Name="d"/>
+                        <Label Content="Диагноз:"/>
+                        <TextBlock Text="{Binding DiagnosisP, Mode=OneTime}" Name="dia"/>
+                        <Label Content="Рекомендации:"/>
+                        <TextBlock Text="{Binding RecomendationsP, Mode=OneTime}" Name="r"/>
+=======
+                    <StackPanel>
+                        <Label Content="Информация о пациенте"></Label>
+                        <Label Content="Имя:"/>
+                        <TextBlock Text="{Binding Name}"/>
+                        <Label Content="Фамилия:"/>
+                        <TextBlock Text="{Binding LastName}"/>
+                        <Label Content="Отчество:"/>
+                        <TextBlock Text="{Binding MiddleName}"/>
+                        <Label Content="День рождения:"/>
+                        <TextBlock Text="{Binding Birthday}"/>
+                        <Label Content="Дата прошлого посещения:"/>
+                        <TextBlock Text="{Binding LastAppointment}"/>
+                        <Label Content="Прошлый доктор:"/>
+                        <TextBlock Text="{Binding LastDoctor}"/>
+                        <Label Content="Диагноз:"/>
+                        <TextBlock Text="{Binding Diagnosis}"/>
+                        <Label Content="Рекомендации:"/>
+                        <TextBlock Text="{Binding Recomendations}"/>
+>>>>>>> 286057ae2e26ffbe2ad59413064300eb1ccd7608
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+        <Grid Grid.Column="2" x:Name="ThreePanel">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="255"/>
+                <RowDefinition Height="255"/>
+            </Grid.RowDefinitions>
+            <Border Width="400" Height="253" BorderThickness="1" BorderBrush="Black" Grid.Row="0" >
+                <StackPanel Orientation="Horizontal" Grid.Row="1">
+                    <StackPanel>
+                        <Label Content="Введите имя пациента:"/>
+                        <Label Content="Введите фамилию пациента:"/>
+                        <Label Content="Введите отчество пациента:"/>
+                        <Label Content="Введите день рождения пациента:"/>
+                        <Label Content="Введите дату посещения пациента:"/>
+                        <Label Content="Введите доктора пациента:"/>
+                        <Label Content="Введите диазноз пациента:"/>
+                        <Label Content="Введите рекомендации для пациента:"/>
+                    </StackPanel>
+                    <StackPanel>
+<<<<<<< HEAD
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Name="NameP" Text="{Binding NameP, Mode=TwoWay}"></TextBox>
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Name="LastNameP" Text="{Binding LastNameP, Mode=TwoWay}"></TextBox>
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Name="MiddleNameP" Text="{Binding MiddleNameP, Mode=TwoWay}"></TextBox>
+                        <DatePicker Margin="4" Width="150" Height="22" HorizontalAlignment="Stretch" Name="BirthdayP" Text="{Binding BirthdayP, Mode=TwoWay}"/>
+                        <DatePicker Margin="4" Width="150" Height="22" HorizontalAlignment="Stretch" Name="DateP" Text="{Binding LastAppointmentP, Mode=TwoWay}"/>
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Name="DoctorP" Text="{Binding LastDoctorP, Mode=TwoWay}"></TextBox>
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Name="DiagnosisP" Text="{Binding DiagnosisP, Mode=TwoWay}"></TextBox>
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Name="RecP" Text="{Binding RecomendationsP, Mode=TwoWay}"></TextBox>
+                        <Button Width="70" Height="20" Content="Добавить" Click="ButtonAddP_Click"></Button>
+=======
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch"></TextBox>
+                        <Button Width="70" Height="20" Content="Найти" Click="Button2_Click"></Button>
+>>>>>>> 286057ae2e26ffbe2ad59413064300eb1ccd7608
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+            <Border Width="400" Height="255" BorderThickness="1" BorderBrush="Black" Grid.Row="1" VerticalAlignment="Top">
+                <StackPanel Orientation="Horizontal" Grid.Row="2">
+                    <StackPanel>
+<<<<<<< HEAD
+                        <Label Content="Изменить имя пациента:"/>
+                        <Label Content="Изменить фамилию пациента:"/>
+                        <Label Content="Изменить отчество пациента:"/>
+                        <Label Content="Изменить день рождения пациента:"/>
+                        <Button Width="70" Height="20" Content="Сбросить" Click="ButtonClear_Click"></Button>
+                    </StackPanel>
+                    <StackPanel x:Name="Ed">
+
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Text="{Binding NameP}" Name="box"></TextBox>
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Text="{Binding LastNameP}" Name="lastBox"></TextBox>
+                        <TextBox Margin="4" Width="150" HorizontalAlignment="Stretch" Text="{Binding MiddleNameP}" Name ="middleBox"></TextBox>
+                        <DatePicker Margin="4" Width="150" HorizontalAlignment="Stretch" Text="{Binding BirthdayP}" Name="birBox"></DatePicker>
+                        <Button Width="70" Height="20" Content="Изменить" Click="ButtonEdit_Click"></Button>
+=======
+                        <Label Content="Информация о пациенте"></Label>
+                        <Label Content="Имя:"/>
+                        <TextBlock Text="{Binding Name}"/>
+                        <Label Content="Фамилия:"/>
+                        <TextBlock Text="{Binding LastName}"/>
+                        <Label Content="Отчество:"/>
+                        <TextBlock Text="{Binding MiddleName}"/>
+>>>>>>> 286057ae2e26ffbe2ad59413064300eb1ccd7608
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+<<<<<<< HEAD
+        <Grid Grid.ColumnSpan="3" Grid.Row="1">
+            <StackPanel Orientation="Horizontal">
+            <StackPanel>
+            <Label Content="Докторов:"></Label>
+             <Label Content="Пациентов:"></Label>   
+                </StackPanel>
+            <StackPanel>
+                    <TextBlock Width="40" Text="{Binding DoctorsCount}"></TextBlock>
+                    <TextBlock Width="40" Text="{Binding PaсientsCount}"/>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+=======
+>>>>>>> 286057ae2e26ffbe2ad59413064300eb1ccd7608
+    </Grid>
+    
+</Window>

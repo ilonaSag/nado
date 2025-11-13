@@ -1,0 +1,8 @@
+{
+"Name": "Иванов",
+"LastName": "Иван",
+"MiddleName": "Иванович",
+"Specialisation": "Терапевт",
+"Password": "1234",
+"ReturnPassword": "1234"
+}

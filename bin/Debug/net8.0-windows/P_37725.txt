@@ -1,0 +1,1 @@
+{"IdP":"37725","NameP":"dima","LastNameP":"kolov","MiddleNameP":"Petrov","BirthdayP":"21.11.2025","LastAppointmentP":"07.11.2025","LastDoctorP":"aleksey","DiagnosisP":"orvi","RecomendationsP":"hodit"}
